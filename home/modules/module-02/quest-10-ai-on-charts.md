@@ -62,7 +62,7 @@ The examples use your 4 weekly averages from the Introduction, in °F:
 | **Direction 2** | The AI suggests a chart. You check whether the suggestion fits the question and the data. | The AI suggests a pie chart with one slice for each week. |
 | **Claim** | One statement that could be checked. An AI sentence is a claim until you check it against the data. | "Temperatures rose steadily all month." |
 | **Verdict** | Your ruling on one claim: right, wrong, or unverifiable, with the number that settles it. | Wrong: week 3 was 63 − 49 = **14°F** colder than week 2. |
-| **Unverifiable** | A claim that nothing you computed can settle. It isn't right or wrong yet. It's unchecked. | "It was sunny most days." The data has no column for sun or clouds. |
+| **Unverifiable** | A claim you checked, but this data can't answer. It could still be true. To settle it, you would need more data. | "It was sunny most days." The data has no column for sun or clouds. |
 
 Computing your own numbers first is the habit from [Looks Right. Is It?](../module-01/quest-10-debugging.md). There, you worked out the expected answer by hand before you ran the code. Here, you work out the numbers before you read the AI's answer.
 
